@@ -1,0 +1,37 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+nav ul{
+  display: flex;
+  justify-content: space-between;
+}
+nav ul li a{
+  text-decoration: none;
+}
+.move{
+  margin-left: 800px !important;
+  /* margin-right: auto !important; */
+}
+.block-quote{
+  max-width: 800px;
+  /* margin: 10px 30px; */
+  padding: 50px 90px;
+  background-color: #f1f5f9;
+  border: 1px solid gray;
+  box-sizing: border-box;
+  border-radius: 15px;
+}
+.block--quote::before{
+content: "\201c";
+font-size: 100px;
+color: red;
+}
+.block--quote::after{
+  content: "\201c";
+  font-size: 100px;
+  color: red;
+  margin-left: 810px;
+  margin-top: -500px;
+  }
